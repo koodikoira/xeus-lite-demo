@@ -8,6 +8,4 @@ dependencies:
   - numpy
   - matplotlib
   - pandas
-  - ipywidgets
-  - IPython.display
   - bqplot
