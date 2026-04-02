@@ -5,3 +5,9 @@ channels:
 dependencies:
   - xeus-python
   - ipycanvas
+  - numpy
+  - matplotlib
+  - pandas
+  - ipywidgets
+  - IPython.display
+  - bqplot
